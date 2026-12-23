@@ -94,3 +94,10 @@ Output is ordered and reproducible. Ambiguity is reported, never guessed. Flags 
 ## History
 
 - v0.1.0: initial tagged release.
+
+## Docs files
+
+- https://raw.githubusercontent.com/gomyx/muzez/main/docs/vokun.md
+- https://raw.githubusercontent.com/fehoz/ceqap/main/docs/dogis.md
+- https://raw.githubusercontent.com/fehoz/cojoz/main/docs/pidox.md
+- https://raw.githubusercontent.com/fehoz/vajaw/main/docs/korel.md
